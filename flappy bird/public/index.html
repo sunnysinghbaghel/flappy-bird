@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Flappy Bird Final</title>
+
+  <!-- Zoom Disable -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* Back Button Style (agar style.css me nahi hai to ye use hoga) */
+    #backBtn {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      padding: 10px 15px;
+      font-size: 18px;
+      background: black;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      z-index: 10;
+    }
+
+    #backBtn:hover {
+      background: #333;
+    }
+  </style>
+</head>
+<body>
+
+<!-- 🔙 Back Button -->
+<button onclick="goBack()" id="backBtn">⬅ Back</button>
+
+<canvas id="gameCanvas"></canvas>
+
+<script src="script.js"></script>
+
+<script>
+  // Go to home.html
+  function goBack() {
+    window.location.href = "home.html";
+  }
+</script>
+
+</body>
+</html>
